@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>结构方案对比报告</title>
+    <style>
+        body { font-family: "Microsoft YaHei", Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1400px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; }
+        h1 { color: #1a5276; border-bottom: 3px solid #2980b9; padding-bottom: 10px; }
+        h2 { color: #2c3e50; margin-top: 30px; border-left: 4px solid #3498db; padding-left: 10px; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { padding: 12px; text-align: center; border: 1px solid #ddd; }
+        th { background-color: #3498db; color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        .best { background-color: #d4edda !important; font-weight: bold; }
+        .data-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; margin: 15px 0; }
+        .data-card { background: #f8f9fa; padding: 20px; border-radius: 8px; border-top: 3px solid #3498db; }
+        .data-card h4 { margin: 0 0 10px 0; color: #2c3e50; }
+        .data-card .value { font-size: 24px; font-weight: bold; color: #2980b9; }
+        .scheme-box { border: 1px solid #ddd; padding: 15px; border-radius: 8px; margin-bottom: 10px; }
+        .tag { display: inline-block; background: #3498db; color: white; padding: 3px 8px; border-radius: 4px; font-size: 12px; margin-right: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏗️ 结构方案对比报告</h1>
+        <p><strong>报告生成时间：</strong>2026年05月27日 11:33:45</p>
+        <p><strong>推荐方案：</strong><span style="color: #27ae60; font-weight: bold;">方案B-大型化</span></p>
+
+        <h2>一、对比方案概述</h2>
+
+        <div class="scheme-box">
+            <h3>方案A-标准型</h3>
+            <p>标准点吸收式波浪能装置，适用于常规海况</p>
+            <span class="tag">标准</span> <span class="tag">点吸收式</span>
+            <p><small>浮体半径: 5.0m | 吃水: 3.0m | 质量: 50t</small></p>
+        </div>
+
+        <div class="scheme-box">
+            <h3>方案B-大型化</h3>
+            <p>增大浮体半径，提高波浪能捕获效率</p>
+            <span class="tag">大型</span> <span class="tag">高效率</span>
+            <p><small>浮体半径: 7.0m | 吃水: 4.0m | 质量: 80t</small></p>
+        </div>
+
+        <div class="scheme-box">
+            <h3>方案C-紧凑型</h3>
+            <p>紧凑设计，适用于安装空间受限的场合</p>
+            <span class="tag">紧凑</span> <span class="tag">轻量化</span>
+            <p><small>浮体半径: 3.5m | 吃水: 2.5m | 质量: 30t</small></p>
+        </div>
+
+        <h2>二、方案对比汇总</h2>
+        <table>
+            <tr>
+                <th>方案名称</th>
+                <th>平均功率 (kW)</th>
+                <th>平均应力 (MPa)</th>
+                <th>平均安全系数</th>
+                <th>平均疲劳寿命 (年)</th>
+                <th>完成案例数</th>
+            </tr>
+
+            <tr class="best">
+                <td>方案B-大型化 🏆</td>
+                <td>5.52</td>
+                <td>544.5</td>
+                <td>0.46</td>
+                <td>0.0</td>
+                <td>5</td>
+            </tr>
+
+            <tr class="">
+                <td>方案C-紧凑型</td>
+                <td>1.36</td>
+                <td>513.6</td>
+                <td>0.62</td>
+                <td>0.0</td>
+                <td>5</td>
+            </tr>
+
+            <tr class="">
+                <td>方案A-标准型</td>
+                <td>3.84</td>
+                <td>544.4</td>
+                <td>0.46</td>
+                <td>0.0</td>
+                <td>5</td>
+            </tr>
+
+        </table>
+
+        <h2>三、详细对比数据</h2>
+        <table>
+            <tr>
+                <th>方案</th>
+                <th>波高 (m)</th>
+                <th>周期 (s)</th>
+                <th>最大激励力 (kN)</th>
+                <th>最大辐射力 (kN)</th>
+                <th>最大位移 (m)</th>
+                <th>最大应力 (MPa)</th>
+                <th>安全系数</th>
+                <th>平均功率 (kW)</th>
+                <th>年发电量 (kWh)</th>
+                <th>疲劳寿命 (年)</th>
+            </tr>
+
+            <tr>
+                <td>方案A-标准型</td>
+                <td>1.5</td>
+                <td>6.0</td>
+                <td>561.5</td>
+                <td>650.9</td>
+                <td>10.00</td>
+                <td>544.4</td>
+                <td>0.46</td>
+                <td>5.39</td>
+                <td>47221</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案A-标准型</td>
+                <td>2.0</td>
+                <td>7.0</td>
+                <td>711.4</td>
+                <td>656.9</td>
+                <td>10.00</td>
+                <td>544.4</td>
+                <td>0.46</td>
+                <td>3.71</td>
+                <td>32495</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案A-标准型</td>
+                <td>2.5</td>
+                <td>8.0</td>
+                <td>908.9</td>
+                <td>741.7</td>
+                <td>10.00</td>
+                <td>544.4</td>
+                <td>0.46</td>
+                <td>2.10</td>
+                <td>18362</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案A-标准型</td>
+                <td>3.0</td>
+                <td>9.0</td>
+                <td>1141.3</td>
+                <td>937.3</td>
+                <td>10.00</td>
+                <td>544.4</td>
+                <td>0.46</td>
+                <td>2.77</td>
+                <td>24262</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案A-标准型</td>
+                <td>3.5</td>
+                <td>10.0</td>
+                <td>1302.1</td>
+                <td>993.7</td>
+                <td>10.00</td>
+                <td>544.4</td>
+                <td>0.46</td>
+                <td>5.25</td>
+                <td>46019</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案B-大型化</td>
+                <td>1.5</td>
+                <td>6.0</td>
+                <td>1401.3</td>
+                <td>2119.2</td>
+                <td>14.00</td>
+                <td>544.5</td>
+                <td>0.46</td>
+                <td>1.61</td>
+                <td>14147</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案B-大型化</td>
+                <td>2.0</td>
+                <td>7.0</td>
+                <td>1618.8</td>
+                <td>2064.7</td>
+                <td>14.00</td>
+                <td>544.5</td>
+                <td>0.46</td>
+                <td>5.40</td>
+                <td>47279</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案B-大型化</td>
+                <td>2.5</td>
+                <td>8.0</td>
+                <td>2277.1</td>
+                <td>1900.9</td>
+                <td>14.00</td>
+                <td>544.5</td>
+                <td>0.46</td>
+                <td>4.96</td>
+                <td>43486</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案B-大型化</td>
+                <td>3.0</td>
+                <td>9.0</td>
+                <td>1988.7</td>
+                <td>2657.8</td>
+                <td>14.00</td>
+                <td>544.5</td>
+                <td>0.46</td>
+                <td>7.88</td>
+                <td>69040</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案B-大型化</td>
+                <td>3.5</td>
+                <td>10.0</td>
+                <td>2444.5</td>
+                <td>2884.1</td>
+                <td>14.00</td>
+                <td>544.5</td>
+                <td>0.46</td>
+                <td>7.76</td>
+                <td>67945</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案C-紧凑型</td>
+                <td>1.5</td>
+                <td>6.0</td>
+                <td>257.9</td>
+                <td>265.3</td>
+                <td>7.00</td>
+                <td>340.4</td>
+                <td>0.88</td>
+                <td>0.37</td>
+                <td>3254</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案C-紧凑型</td>
+                <td>2.0</td>
+                <td>7.0</td>
+                <td>347.3</td>
+                <td>223.4</td>
+                <td>7.00</td>
+                <td>402.8</td>
+                <td>0.74</td>
+                <td>1.74</td>
+                <td>15218</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案C-紧凑型</td>
+                <td>2.5</td>
+                <td>8.0</td>
+                <td>412.7</td>
+                <td>232.3</td>
+                <td>7.00</td>
+                <td>518.3</td>
+                <td>0.58</td>
+                <td>2.42</td>
+                <td>21188</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案C-紧凑型</td>
+                <td>3.0</td>
+                <td>9.0</td>
+                <td>634.1</td>
+                <td>262.3</td>
+                <td>7.00</td>
+                <td>653.2</td>
+                <td>0.46</td>
+                <td>0.95</td>
+                <td>8356</td>
+                <td>0.0</td>
+            </tr>
+
+            <tr>
+                <td>方案C-紧凑型</td>
+                <td>3.5</td>
+                <td>10.0</td>
+                <td>648.8</td>
+                <td>373.1</td>
+                <td>7.00</td>
+                <td>653.2</td>
+                <td>0.46</td>
+                <td>1.33</td>
+                <td>11663</td>
+                <td>0.0</td>
+            </tr>
+
+        </table>
+
+        <h2>四、方案推荐说明</h2>
+        <div style="background: #d4edda; padding: 20px; border-radius: 8px; border-left: 4px solid #28a745;">
+            <p><strong>推荐方案：</strong>{report.best_scheme}</p>
+            <p>推荐依据：综合考虑发电功率（40%权重）、结构安全系数（30%权重）和疲劳寿命（30%权重）进行多目标优化评分。</p>
+        </div>
+
+        <hr>
+        <p style="text-align: center; color: #7f8c8d;">
+            <em>本报告由波浪能发电仿真系统自动生成</em>
+        </p>
+    </div>
+</body>
+</html>

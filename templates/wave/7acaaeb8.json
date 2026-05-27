@@ -1,0 +1,23 @@
+{
+  "template_id": "7acaaeb8",
+  "name": "默认海况-常规",
+  "description": "适用于常规海况的默认配置",
+  "template_type": "wave",
+  "created_at": "2026-05-27T11:31:54.802020",
+  "updated_at": "2026-05-27T11:31:54.802020",
+  "data": {
+    "spectrum_type": "JONSWAP",
+    "significant_wave_height": 2.5,
+    "peak_period": 8.0,
+    "gamma": 3.3,
+    "wave_direction": 0.0,
+    "directional_spreading": 30.0,
+    "water_depth": 50.0,
+    "simulation_duration": 600.0,
+    "time_step": 0.1
+  },
+  "tags": [
+    "默认",
+    "常规海况"
+  ]
+}

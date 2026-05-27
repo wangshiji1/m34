@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>波浪能发电装置批量仿真报告</title>
+    <style>
+        body { font-family: "Microsoft YaHei", Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; }
+        h1 { color: #1a5276; border-bottom: 3px solid #2980b9; padding-bottom: 10px; }
+        h2 { color: #2c3e50; margin-top: 30px; border-left: 4px solid #3498db; padding-left: 10px; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { padding: 12px; text-align: left; border: 1px solid #ddd; }
+        th { background-color: #3498db; color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        .data-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 15px 0; }
+        .data-card { background: #f8f9fa; padding: 20px; border-radius: 8px; border-top: 3px solid #3498db; }
+        .data-card h4 { margin: 0 0 10px 0; color: #2c3e50; }
+        .data-card .value { font-size: 24px; font-weight: bold; color: #2980b9; }
+        .data-card .unit { font-size: 14px; color: #7f8c8d; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌊 波浪能发电装置批量仿真报告</h1>
+        <p><strong>报告生成时间：</strong>2026年05月27日 11:19:56</p>
+
+        <h2>一、批量仿真概述</h2>
+        <div class="data-grid">
+            <div class="data-card">
+                <h4>仿真海况数量</h4>
+                <span class="value">25</span>
+                <span class="unit">个</span>
+            </div>
+            <div class="data-card">
+                <h4>总仿真时间</h4>
+                <span class="value">27.4</span>
+                <span class="unit">秒</span>
+            </div>
+            <div class="data-card">
+                <h4>平均发电功率</h4>
+                <span class="value">3.06</span>
+                <span class="unit">kW</span>
+            </div>
+            <div class="data-card">
+                <h4>预计年发电量</h4>
+                <span class="value">26787</span>
+                <span class="unit">kWh</span>
+            </div>
+        </div>
+
+        <h2>二、各海况仿真结果</h2>
+        <table>
+            <tr>
+                <th>序号</th>
+                <th>有效波高(m)</th>
+                <th>谱峰周期(s)</th>
+                <th>平均功率(kW)</th>
+                <th>峰值功率(kW)</th>
+                <th>安全系数</th>
+                <th>状态</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>2.00</td>
+                <td>6.00</td>
+                <td>5.53</td>
+                <td>26.38</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>2.00</td>
+                <td>6.75</td>
+                <td>1.70</td>
+                <td>14.16</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>2.00</td>
+                <td>7.50</td>
+                <td>3.03</td>
+                <td>26.28</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>2.00</td>
+                <td>8.25</td>
+                <td>2.68</td>
+                <td>22.66</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>2.00</td>
+                <td>9.00</td>
+                <td>3.57</td>
+                <td>26.18</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td>2.25</td>
+                <td>6.00</td>
+                <td>4.80</td>
+                <td>26.37</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>2.25</td>
+                <td>6.75</td>
+                <td>2.46</td>
+                <td>25.35</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>8</td>
+                <td>2.25</td>
+                <td>7.50</td>
+                <td>1.65</td>
+                <td>17.37</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>9</td>
+                <td>2.25</td>
+                <td>8.25</td>
+                <td>2.92</td>
+                <td>26.22</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>10</td>
+                <td>2.25</td>
+                <td>9.00</td>
+                <td>4.03</td>
+                <td>26.35</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>11</td>
+                <td>2.50</td>
+                <td>6.00</td>
+                <td>4.96</td>
+                <td>26.38</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>12</td>
+                <td>2.50</td>
+                <td>6.75</td>
+                <td>0.76</td>
+                <td>8.41</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>13</td>
+                <td>2.50</td>
+                <td>7.50</td>
+                <td>4.47</td>
+                <td>26.31</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>14</td>
+                <td>2.50</td>
+                <td>8.25</td>
+                <td>1.89</td>
+                <td>23.34</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>15</td>
+                <td>2.50</td>
+                <td>9.00</td>
+                <td>3.10</td>
+                <td>23.45</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>16</td>
+                <td>2.75</td>
+                <td>6.00</td>
+                <td>1.07</td>
+                <td>13.81</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>17</td>
+                <td>2.75</td>
+                <td>6.75</td>
+                <td>5.48</td>
+                <td>26.38</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>18</td>
+                <td>2.75</td>
+                <td>7.50</td>
+                <td>3.92</td>
+                <td>26.36</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>19</td>
+                <td>2.75</td>
+                <td>8.25</td>
+                <td>2.66</td>
+                <td>25.69</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>20</td>
+                <td>2.75</td>
+                <td>9.00</td>
+                <td>2.88</td>
+                <td>26.31</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>21</td>
+                <td>3.00</td>
+                <td>6.00</td>
+                <td>0.94</td>
+                <td>8.94</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>22</td>
+                <td>3.00</td>
+                <td>6.75</td>
+                <td>1.88</td>
+                <td>17.55</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>23</td>
+                <td>3.00</td>
+                <td>7.50</td>
+                <td>3.19</td>
+                <td>26.19</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>24</td>
+                <td>3.00</td>
+                <td>8.25</td>
+                <td>2.93</td>
+                <td>22.48</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+            <tr>
+                <td>25</td>
+                <td>3.00</td>
+                <td>9.00</td>
+                <td>3.93</td>
+                <td>25.74</td>
+                <td>0.46</td>
+                <td>completed</td>
+            </tr>
+
+        </table>
+
+        <h2>三、功率矩阵 (kW)</h2>
+        <div style="overflow-x: auto;">
+            <table>
+                <tr><th>H\T</th>
+<th>6.0s</th><th>6.8s</th><th>7.5s</th><th>8.2s</th><th>9.0s</th></tr><tr><td><strong>2.0m</strong></td><td>5.53</td><td>1.70</td><td>3.03</td><td>2.68</td><td>3.57</td></tr><tr><td><strong>2.2m</strong></td><td>4.80</td><td>2.46</td><td>1.65</td><td>2.92</td><td>4.03</td></tr><tr><td><strong>2.5m</strong></td><td>4.96</td><td>0.76</td><td>4.47</td><td>1.89</td><td>3.10</td></tr><tr><td><strong>2.8m</strong></td><td>1.07</td><td>5.48</td><td>3.92</td><td>2.66</td><td>2.88</td></tr><tr><td><strong>3.0m</strong></td><td>0.94</td><td>1.88</td><td>3.19</td><td>2.93</td><td>3.93</td></tr>
+            </table>
+        </div>
+
+        <h2>四、结论与建议</h2>
+        <div style="background: #fff3cd; padding: 15px; border-radius: 5px; border-left: 4px solid #ffc107;">
+            <p>基于批量仿真结果，建议进一步分析装置在常见海况下的发电性能，
+            优化PTO系统参数以提高整体能量捕获效率。</p>
+        </div>
+
+        <hr>
+        <p style="text-align: center; color: #7f8c8d;">
+            <em>本报告由波浪能发电仿真系统自动生成</em>
+        </p>
+    </div>
+</body>
+</html>

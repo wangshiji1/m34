@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>波浪能发电装置仿真报告</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1a5276;
+            border-bottom: 3px solid #2980b9;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 30px;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+        }
+        h3 {
+            color: #34495e;
+            margin-top: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .highlight {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+        }
+        .success {
+            background-color: #d4edda;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #28a745;
+            margin: 15px 0;
+        }
+        .warning {
+            background-color: #f8d7da;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #dc3545;
+            margin: 15px 0;
+        }
+        .info {
+            background-color: #d1ecf1;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #17a2b8;
+            margin: 15px 0;
+        }
+        .data-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 15px 0;
+        }
+        .data-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 3px solid #3498db;
+        }
+        .data-card h4 {
+            margin: 0 0 10px 0;
+            color: #2c3e50;
+        }
+        .data-card .value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2980b9;
+        }
+        .data-card .unit {
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌊 波浪能发电装置仿真报告</h1>
+        <p><strong>报告生成时间：</strong>2026年05月27日 11:04:53</p>
+
+        <h2>一、仿真概述</h2>
+        <div class="info">
+            <p>本报告基于线性波理论和势流理论，对波浪能发电装置在特定海况下的
+            水动力性能、结构响应、功率输出及疲劳寿命进行了全面仿真分析。</p>
+        </div>
+
+        <h2>二、输入参数</h2>
+        <h3>2.1 海浪参数</h3>
+        <table>
+            <tr><th>参数</th><th>数值</th><th>单位</th></tr>
+            <tr><td>波浪谱类型</td><td>JONSWAP</td><td>-</td></tr>
+            <tr><td>有效波高</td><td>2.50</td><td>m</td></tr>
+            <tr><td>谱峰周期</td><td>8.00</td><td>s</td></tr>
+            <tr><td>峰值增强因子</td><td>3.3</td><td>-</td></tr>
+            <tr><td>波浪方向</td><td>0.0</td><td>°</td></tr>
+            <tr><td>水深</td><td>50.0</td><td>m</td></tr>
+            <tr><td>仿真时长</td><td>600</td><td>s</td></tr>
+        </table>
+
+        <h3>2.2 装置结构参数</h3>
+        <table>
+            <tr><th>参数</th><th>数值</th><th>单位</th></tr>
+            <tr><td>装置类型</td><td>point_absorber</td><td>-</td></tr>
+            <tr><td>浮体半径</td><td>5.00</td><td>m</td></tr>
+            <tr><td>吃水深度</td><td>3.00</td><td>m</td></tr>
+            <tr><td>浮体质量</td><td>50000</td><td>kg</td></tr>
+            <tr><td>阻尼系数</td><td>2000.0</td><td>N·s/m</td></tr>
+            <tr><td>刚度系数</td><td>1500.0</td><td>N/m</td></tr>
+            <tr><td>屈服强度</td><td>250.0</td><td>MPa</td></tr>
+        </table>
+
+        <h2>三、波浪场分析</h2>
+        <div class="data-grid">
+            <div class="data-card">
+                <h4>波浪能量</h4>
+                <span class="value">7.86</span>
+                <span class="unit">kJ/m²</span>
+            </div>
+            <div class="data-card">
+                <h4>最大波面升高</h4>
+                <span class="value">1.07</span>
+                <span class="unit">m</span>
+            </div>
+            <div class="data-card">
+                <h4>最大水质点速度</h4>
+                <span class="value">1.15</span>
+                <span class="unit">m/s</span>
+            </div>
+        </div>
+
+        <h2>四、水动力载荷分析</h2>
+        <div class="data-grid">
+            <div class="data-card">
+                <h4>最大激励力</h4>
+                <span class="value">939.06</span>
+                <span class="unit">kN</span>
+            </div>
+            <div class="data-card">
+                <h4>最大辐射力</h4>
+                <span class="value">734.92</span>
+                <span class="unit">kN</span>
+            </div>
+            <div class="data-card">
+                <h4>附加质量</h4>
+                <span class="value">268.25</span>
+                <span class="unit">t</span>
+            </div>
+        </div>
+
+        <h2>五、结构应力分析</h2>
+        <div class="data-grid">
+            <div class="data-card">
+                <h4>最大Von Mises应力</h4>
+                <span class="value">23170.56</span>
+                <span class="unit">MPa</span>
+            </div>
+            <div class="data-card">
+                <h4>应力集中系数</h4>
+                <span class="value">2.72</span>
+                <span class="unit">-</span>
+            </div>
+            <div class="data-card">
+                <h4>安全系数</h4>
+                <span class="value">0.01</span>
+                <span class="unit">-</span>
+            </div>
+        </div>
+
+        <div class='warning'><p>⚠️ 结构安全系数低于1.5，建议进行结构优化或降低设计海况。</p></div>
+
+        <h2>六、功率输出预测</h2>
+        <div class="data-grid">
+            <div class="data-card">
+                <h4>平均功率</h4>
+                <span class="value">2.93</span>
+                <span class="unit">kW</span>
+            </div>
+            <div class="data-card">
+                <h4>峰值功率</h4>
+                <span class="value">26.36</span>
+                <span class="unit">kW</span>
+            </div>
+            <div class="data-card">
+                <h4>容量因子</h4>
+                <span class="value">5.9</span>
+                <span class="unit">%</span>
+            </div>
+            <div class="data-card">
+                <h4>年发电量</h4>
+                <span class="value">25706</span>
+                <span class="unit">kWh</span>
+            </div>
+        </div>
+
+        <h2>七、疲劳寿命评估</h2>
+        <div class="data-grid">
+            <div class="data-card">
+                <h4>疲劳损伤率</h4>
+                <span class="value">55860506.055447</span>
+                <span class="unit">/s</span>
+            </div>
+            <div class="data-card">
+                <h4>预计疲劳寿命</h4>
+                <span class="value">0.0</span>
+                <span class="unit">年</span>
+            </div>
+            <div class="data-card">
+                <h4>累积损伤</h4>
+                <span class="value">55860506.055447</span>
+                <span class="unit">-</span>
+            </div>
+        </div>
+
+        <div class='warning'><p>⚠️ 预计疲劳寿命低于25年，建议进行结构优化或材料升级。</p></div>
+
+        <h2>八、结论与建议</h2>
+        <div class="highlight">
+            <h4>主要结论：</h4>
+            <ol>
+                <li>在有效波高2.5m、谱峰周期8.0s的海况下，
+                    装置平均发电功率为2.93kW，年发电量约25706kWh。</li>
+                <li>结构最大Von Mises应力为23170.6MPa，安全系数为0.01。</li>
+                <li>预计疲劳寿命为{fatigue_result.fatigue_life:.1f}年。</li>
+            </ol>
+            <h4>建议：</h4>
+            <ul>
+                <li>建议进一步开展非线性时域仿真验证极端海况下的结构响应</li>
+                <li>可考虑优化PTO阻尼参数以提高能量捕获效率</li>
+                <li>建议进行缩比模型试验验证仿真结果</li>
+            </ul>
+        </div>
+
+        <hr>
+        <p style="text-align: center; color: #7f8c8d;">
+            <em>本报告由波浪能发电仿真系统自动生成</em>
+        </p>
+    </div>
+</body>
+</html>

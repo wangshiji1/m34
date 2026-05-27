@@ -1,0 +1,88 @@
+# ============================================================
+# 波浪能发电仿真系统配置文件
+# ============================================================
+
+# 海浪参数配置
+wave:
+  # 波浪谱类型: JONSWAP, Pierson_Moskowitz, Bretschneider
+  spectrum_type: "JONSWAP"
+  # 有效波高 (m)
+  significant_wave_height: 2.5
+  # 谱峰周期 (s)
+  peak_period: 8.0
+  # 峰值增强因子 (JONSWAP专用)
+  gamma: 3.3
+  # 波浪方向 (度)
+  wave_direction: 0.0
+  # 方向扩散系数
+  directional_spreading: 30.0
+  # 水深 (m)
+  water_depth: 50.0
+  # 仿真时长 (s)
+  simulation_duration: 600.0
+  # 时间步长 (s)
+  time_step: 0.1
+
+# 装置结构参数配置
+structure:
+  # 装置类型: point_absorber, oscillating_water_column, overtopping
+  device_type: "point_absorber"
+  # 浮体半径 (m)
+  buoy_radius: 5.0
+  # 浮体吃水深度 (m)
+  draft: 3.0
+  # 浮体质量 (kg)
+  mass: 50000.0
+  # 阻尼系数 (N·s/m)
+  damping_coefficient: 2000.0
+  # 刚度系数 (N/m)
+  stiffness_coefficient: 1500.0
+  # PTO阻尼系数 (N·s/m)
+  pto_damping: 1500.0
+  # 材料屈服强度 (Pa)
+  yield_strength: 2.5e8
+  # 弹性模量 (Pa)
+  elastic_modulus: 2.1e11
+  # 疲劳强度系数 (Pa)
+  fatigue_strength_coefficient: 1.5e8
+  # S-N曲线斜率
+  sn_curve_slope: 4.0
+  # 截面惯性矩 (m^4)
+  moment_of_inertia: 0.05
+
+# 功率转换系统配置
+power_system:
+  # PTO效率
+  pto_efficiency: 0.85
+  # 发电机效率
+  generator_efficiency: 0.92
+  # 传动效率
+  transmission_efficiency: 0.90
+  # 额定功率 (W)
+  rated_power: 50000.0
+  # 切入速度 (m/s)
+  cut_in_speed: 0.1
+  # 切出速度 (m/s)
+  cut_out_speed: 5.0
+
+# 任务调度配置
+scheduling:
+  # 并行策略: round_robin, load_balanced, hierarchical
+  strategy: "load_balanced"
+  # 每个节点的最大任务数
+  max_tasks_per_node: 4
+  # 任务超时时间 (s)
+  task_timeout: 3600.0
+
+# 报告配置
+report:
+  # 输出格式: pdf, html, txt
+  output_format: "html"
+  # 输出目录
+  output_dir: "./simulation_results"
+  # 包含疲劳分析
+  include_fatigue_analysis: true
+  # 包含应力云图
+  include_stress_cloud: true
+  # 包含功率曲线
+  include_power_curve: true
